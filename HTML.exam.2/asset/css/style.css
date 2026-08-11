@@ -1,0 +1,270 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #111111;
+    color: white;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+    height: 98px;
+    background: #050505;
+    border: 1px solid #555;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 7%;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 38px;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+    height: 680px;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(
+        to bottom,
+        #444444 0%,
+        #292929 35%,
+        #111111 88%
+    );
+}
+
+/* ================= SUN ================= */
+
+.sun {
+    width: 825px;
+    height: 825px;
+    background: #f8e84f;
+    border-radius: 50%;
+    position: absolute;
+
+    left: 50%;
+    top: 11px;
+
+    transform: translateX(-50%);
+}
+
+/* ================= CLOUDS ================= */
+
+.cloud {
+    position: absolute;
+    background: white;
+    width: 125px;
+    height: 24px;
+    border-radius: 30px;
+    z-index: 2;
+}
+
+.cloud::before {
+    content: "";
+    position: absolute;
+    width: 55px;
+    height: 55px;
+    background: white;
+    border-radius: 50%;
+    left: 28px;
+    bottom: 5px;
+}
+
+.cloud::after {
+    content: "";
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    background: white;
+    border-radius: 50%;
+    right: 15px;
+    bottom: 4px;
+}
+
+.cloud-left {
+    left: 7%;
+    top: 215px;
+}
+
+.cloud-right {
+    right: 7%;
+    top: 110px;
+}
+
+/* ================= PARTY CONTENT ================= */
+
+.party-content {
+    position: absolute;
+    z-index: 5;
+    width: 100%;
+    text-align: center;
+    top: 143px;
+}
+
+.party-content p {
+    color: #071875;
+    font-size: 21px;
+    font-weight: 500;
+    margin-bottom: 22px;
+}
+
+.party-content h1 {
+    color: #229fd0;
+    font-family: "Baloo 2", cursive;
+    font-size: 70px;
+    line-height: 1;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 0 #229fd0;
+}
+
+.party-content button {
+    margin-top: 48px;
+    background: #071875;
+    color: white;
+    border: none;
+    padding: 15px 24px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.party-content button:hover {
+    background: #0b269d;
+}
+
+/* ================= VAN ================= */
+
+.van {
+    position: absolute;
+    z-index: 8;
+
+    width: 430px;
+
+    left: 50%;
+    bottom: 25px;
+
+    transform: translateX(-50%);
+}
+
+.van img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ================= SEA ================= */
+
+.sea {
+    position: absolute;
+    z-index: 7;
+
+    width: 100%;
+    height: 85px;
+
+    left: 0;
+    bottom: 0;
+
+    background: #279dca;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+
+    .sun {
+        width: 650px;
+        height: 650px;
+    }
+
+    .party-content h1 {
+        font-size: 55px;
+    }
+
+    .van {
+        width: 380px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        height: 75px;
+        padding: 0 25px;
+    }
+
+    .navbar nav {
+        gap: 15px;
+    }
+
+    .navbar nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        height: 600px;
+    }
+
+    .sun {
+        width: 500px;
+        height: 500px;
+        top: 30px;
+    }
+
+    .party-content {
+        top: 120px;
+    }
+
+    .party-content p {
+        font-size: 16px;
+    }
+
+    .party-content h1 {
+        font-size: 42px;
+    }
+
+    .party-content button {
+        margin-top: 30px;
+    }
+
+    .cloud-left {
+        left: 4%;
+        top: 200px;
+    }
+
+    .cloud-right {
+        right: 4%;
+        top: 90px;
+    }
+
+    .van {
+        width: 330px;
+        bottom: 35px;
+    }
+
+    .sea {
+        height: 65px;
+    }
+}
